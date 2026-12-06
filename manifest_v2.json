@@ -1,0 +1,48 @@
+{
+  "item": {
+    "id": "com.kozin.lyrics",
+    "restype": "quick_app",
+    "name": "腕上歌词本",
+    "description": "搜到的词存本地，没网也能唱。腕上双源直搜任意歌，不用装插件、不用配同步器。\n\n · 搜歌：网易云、酷狗双源直搜，输入歌名或歌手，抬腕就能找\n · 跟唱：三行视窗，当前句居中；注音、翻译逐句配 \n · 对拍：点当前句重新起拍，播放条显示进度\n · 保存：点进去自动存，下次接着唱；全在本地，没网照样翻\n\n支持 Xiaomi Watch S3 / S4 手环 9 Pro、Redmi Watch 5。\n搜歌需连手机借网络，保存好的脱网可看。\n作者：KOZIN",
+    "preview": [
+      "media/Vela_Virtual_Device-2026-12-06-14-29-09.png",
+      "media/Vela_Virtual_Device-2026-12-06-14-31-44.png",
+      "media/Vela_Virtual_Device-2026-12-06-14-31-54.png",
+      "media/Vela_Virtual_Device-2026-12-06-22-57-38.png",
+      "media/Vela_Virtual_Device-2026-12-06-14-35-20.png",
+      "media/Vela_Virtual_Device-2026-12-06-21-35-11.png"
+    ],
+    "icon": "media/icon.png",
+    "cover": "media/cover.png",
+    "author": [
+      {
+        "name": "kozin",
+        "bindABAccount": true
+      }
+    ]
+  },
+  "links": [],
+  "downloads": {
+    "xmrw5": {
+      "version": "1.0.8",
+      "file_name": "downloads/腕上歌词本_方屏版_v1.0.8_同包名正式版.rpk",
+      "versionCode": 9
+    },
+    "xmb9p": {
+      "version": "1.0.8",
+      "file_name": "downloads/腕上歌词本_方屏版_v1.0.8_同包名正式版.rpk",
+      "versionCode": 9
+    },
+    "xmws3": {
+      "version": "2.0.8",
+      "file_name": "downloads/腕上歌词本_圆屏版_v2.0.8_正式版.rpk",
+      "versionCode": 49
+    },
+    "xmws4": {
+      "version": "2.0.8",
+      "file_name": "downloads/腕上歌词本_圆屏版_v2.0.8_正式版.rpk",
+      "versionCode": 49
+    }
+  },
+  "ext": {}
+}
