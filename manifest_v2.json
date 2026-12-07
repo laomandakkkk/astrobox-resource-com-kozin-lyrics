@@ -13,7 +13,7 @@
       "media/Vela_Virtual_Device-2026-12-06-21-35-11.png"
     ],
     "icon": "media/icon.png",
-    "cover": "media/cover.png",
+    "cover": "media/腕上歌词本_头图_v10_副标题特点渐变.png",
     "author": [
       {
         "name": "kozin",
@@ -24,24 +24,24 @@
   "links": [],
   "downloads": {
     "xmrw5": {
-      "version": "1.0.8",
-      "file_name": "downloads/腕上歌词本_方屏版_v1.0.8_同包名正式版.rpk",
-      "versionCode": 9
+      "version": "1.2.0",
+      "file_name": "downloads/腕上歌词本_方屏版_v1.2.0_收藏结构修复正式版.rpk",
+      "versionCode": 12
     },
     "xmb9p": {
-      "version": "1.0.8",
-      "file_name": "downloads/腕上歌词本_方屏版_v1.0.8_同包名正式版.rpk",
-      "versionCode": 9
+      "version": "1.2.0",
+      "file_name": "downloads/腕上歌词本_方屏版_v1.2.0_收藏结构修复正式版.rpk",
+      "versionCode": 12
     },
     "xmws3": {
-      "version": "2.0.8",
-      "file_name": "downloads/腕上歌词本_圆屏版_v2.0.8_正式版.rpk",
-      "versionCode": 49
+      "version": "2.2.0",
+      "file_name": "downloads/腕上歌词本_圆屏版_v2.2.0_收藏结构修复正式版.rpk",
+      "versionCode": 52
     },
     "xmws4": {
-      "version": "2.0.8",
-      "file_name": "downloads/腕上歌词本_圆屏版_v2.0.8_正式版.rpk",
-      "versionCode": 49
+      "version": "2.2.0",
+      "file_name": "downloads/腕上歌词本_圆屏版_v2.2.0_收藏结构修复正式版.rpk",
+      "versionCode": 52
     }
   },
   "ext": {}
