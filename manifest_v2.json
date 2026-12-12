@@ -13,7 +13,7 @@
       "media/Vela_Virtual_Device-2026-12-06-21-35-11.png"
     ],
     "icon": "media/icon.png",
-    "cover": "media/腕上歌词本_封面_一圆一方A_卖点极限版.png",
+    "cover": "media/封面_极简版_缩略图预览.png",
     "author": [
       {
         "name": "kozin",
@@ -24,34 +24,34 @@
   "links": [],
   "downloads": {
     "xmrw5": {
-      "version": "1.3.3",
-      "file_name": "downloads/腕上歌词本_方屏版_v1.3.3_长歌词不糊正式版.rpk",
-      "versionCode": 16
+      "version": "1.3",
+      "file_name": "downloads/腕上歌词本_红米5-6专版_v1.3_键盘满宽修复版.rpk",
+      "versionCode": 25
     },
     "xmb9p": {
-      "version": "1.3.3",
-      "file_name": "downloads/腕上歌词本_方屏版_v1.3.3_长歌词不糊正式版.rpk",
-      "versionCode": 16
+      "version": "1.4.3",
+      "file_name": "downloads/腕上歌词本_方屏版_v1.4.3_仅9Pro声明正式版.rpk",
+      "versionCode": 24
     },
     "xmws3": {
-      "version": "2.3.5",
-      "file_name": "downloads/腕上歌词本_圆屏版_v2.3.5_长歌词不糊正式版.rpk",
-      "versionCode": 58
+      "version": "2.4.2",
+      "file_name": "downloads/腕上歌词本_圆屏版_v2.4.2_明说重启防差评正式版.rpk",
+      "versionCode": 65
     },
     "xmws4": {
-      "version": "2.3.5",
-      "file_name": "downloads/腕上歌词本_圆屏版_v2.3.5_长歌词不糊正式版.rpk",
-      "versionCode": 58
+      "version": "2.4.2",
+      "file_name": "downloads/腕上歌词本_圆屏版_v2.4.2_明说重启防差评正式版.rpk",
+      "versionCode": 65
     },
     "xmrw5xring": {
-      "version": "1.3.3",
-      "file_name": "downloads/腕上歌词本_方屏版_v1.3.3_长歌词不糊正式版.rpk",
-      "versionCode": 16
+      "version": "1.3",
+      "file_name": "downloads/腕上歌词本_红米5-6专版_v1.3_键盘满宽修复版.rpk",
+      "versionCode": 25
     },
     "xmrw6": {
-      "version": "1.3.3",
-      "file_name": "downloads/腕上歌词本_方屏版_v1.3.3_长歌词不糊正式版.rpk",
-      "versionCode": 16
+      "version": "1.3",
+      "file_name": "downloads/腕上歌词本_红米5-6专版_v1.3_键盘满宽修复版.rpk",
+      "versionCode": 25
     }
   },
   "ext": {}
