@@ -3,7 +3,7 @@
     "id": "com.kozin.lyrics",
     "restype": "quick_app",
     "name": "腕上歌词本",
-    "description": "搜到的词存本地，没网也能唱。腕上双源直搜任意歌，不用装插件、不用配同步器。\n\n · 搜歌：网易云、酷狗双源直搜，输入歌名或歌手，抬腕就能找\n · 跟唱：三行视窗，当前句居中；注音、翻译逐句配 \n · 对拍：点当前句重新起拍，播放条显示进度\n · 保存：点进去自动存，下次接着唱；全在本地，没网照样翻\n\n支持 Xiaomi Watch S3 / S4 手环 9 Pro、Redmi Watch 5/6。\n搜歌需连手机借网络，保存好的脱网可看。\n作者：KOZIN",
+    "description": "搜到的词存本地，没网也能唱。腕上双源直搜任意歌，不用装插件。\n\n · 搜歌：网易云、酷狗双源直搜，输入歌名或歌手，抬腕就能找\n · 跟唱：三行视窗，当前句居中；注音、翻译逐句配 \n · 对拍：点当前句重新起拍，播放条显示进度\n · 保存：点进去自动存，下次接着唱；全在本地，没网照样翻\n\n支持 Xiaomi Watch S3 / S4 手环 9 Pro、Redmi Watch 5/6。\n搜歌需连手机借网络，保存好的脱网可看。\n作者：KOZIN",
     "preview": [
       "media/Vela_Virtual_Device-2026-12-06-14-29-09.png",
       "media/Vela_Virtual_Device-2026-12-06-14-31-44.png",
@@ -24,34 +24,34 @@
   "links": [],
   "downloads": {
     "xmrw5": {
-      "version": "1.4.1",
-      "file_name": "downloads/腕上歌词本_红米5-6_v1.4.1_双源搜索修复版.rpk",
-      "versionCode": 28
+      "version": "1.4.4",
+      "file_name": "downloads/腕上歌词本同步版_红米_v1.4.4.rpk",
+      "versionCode": 31
     },
     "xmb9p": {
-      "version": "1.4.4",
-      "file_name": "downloads/腕上歌词本_方屏_v1.4.4_引流版.rpk",
-      "versionCode": 25
+      "version": "1.4.7",
+      "file_name": "downloads/腕上歌词本同步版_方屏_v1.4.7.rpk",
+      "versionCode": 28
     },
     "xmws3": {
-      "version": "2.5.3",
-      "file_name": "downloads/腕上歌词本_圆屏_v2.5.3_引流版.rpk",
-      "versionCode": 71
+      "version": "2.5.6",
+      "file_name": "downloads/腕上歌词本同步版_圆屏_v2.5.6.rpk",
+      "versionCode": 74
     },
     "xmws4": {
-      "version": "2.5.3",
-      "file_name": "downloads/腕上歌词本_圆屏_v2.5.3_引流版.rpk",
-      "versionCode": 71
+      "version": "2.5.6",
+      "file_name": "downloads/腕上歌词本同步版_圆屏_v2.5.6.rpk",
+      "versionCode": 74
     },
     "xmrw5xring": {
-      "version": "1.4.1",
-      "file_name": "downloads/腕上歌词本_红米5-6_v1.4.1_双源搜索修复版.rpk",
-      "versionCode": 28
+      "version": "1.4.4",
+      "file_name": "downloads/腕上歌词本同步版_红米_v1.4.4.rpk",
+      "versionCode": 31
     },
     "xmrw6": {
-      "version": "1.4.1",
-      "file_name": "downloads/腕上歌词本_红米5-6_v1.4.1_双源搜索修复版.rpk",
-      "versionCode": 28
+      "version": "1.4.4",
+      "file_name": "downloads/腕上歌词本同步版_红米_v1.4.4.rpk",
+      "versionCode": 31
     }
   },
   "ext": {}
