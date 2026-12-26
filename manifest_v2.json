@@ -26,62 +26,134 @@
     "xmrw5": {
       "version": "1.4.10",
       "file_name": "downloads/腕上歌词本同步版_红米_v1.4.10.rpk",
-      "versionCode": 37
+      "versionCode": 37,
+      "updatelogs": [
+        {
+          "version": "1.4.10",
+          "content": "1. 添加了QQ音乐歌词源。加上原有的网易云、酷狗，表上直搜现为三源，\n   像周杰伦这类别处搜不到原唱的歌，也能在这里找到词。\n\n2. 丰富了同步器的功能，可扫码下载。首次打开会弹出本次更新页，\n   页内附有同步器二维码，扫码即可下载手机端 KOLINK；\n   关于页的「手机端同步器」也随时能再打开。"
+        }
+      ]
     },
     "xmb9p": {
       "version": "1.5.3",
       "file_name": "downloads/腕上歌词本同步版_方屏_v1.5.3.rpk",
-      "versionCode": 34
+      "versionCode": 34,
+      "updatelogs": [
+        {
+          "version": "1.5.3",
+          "content": "1. 添加了QQ音乐歌词源。加上原有的网易云、酷狗，表上直搜现为三源，\n   像周杰伦这类别处搜不到原唱的歌，也能在这里找到词。\n2. 丰富了同步器的功能，可扫码下载。首次打开会弹出本次更新页，\n   页内附有同步器二维码，扫码即可下载手机端 KOLINK；\n   关于页的「手机端同步器」也随时能再打开。"
+        }
+      ]
     },
     "xmws3": {
       "version": "2.6.2",
       "file_name": "downloads/腕上歌词本同步版_圆屏_v2.6.2.rpk",
-      "versionCode": 80
+      "versionCode": 80,
+      "updatelogs": [
+        {
+          "version": "2.6.2",
+          "content": "1. 添加了QQ音乐歌词源。加上原有的网易云、酷狗，表上直搜现为三源，\n   像周杰伦这类别处搜不到原唱的歌，也能在这里找到词。\n\n2. 丰富了同步器的功能，可扫码下载。首次打开会弹出本次更新页，\n   页内附有同步器二维码，扫码即可下载手机端 KOLINK；\n   关于页的「手机端同步器」也随时能再打开。"
+        }
+      ]
     },
     "xmws4": {
       "version": "2.6.2",
       "file_name": "downloads/腕上歌词本同步版_圆屏_v2.6.2.rpk",
-      "versionCode": 80
+      "versionCode": 80,
+      "updatelogs": [
+        {
+          "version": "2.6.2",
+          "content": "1. 添加了QQ音乐歌词源。加上原有的网易云、酷狗，表上直搜现为三源，\n   像周杰伦这类别处搜不到原唱的歌，也能在这里找到词。\n\n2. 丰富了同步器的功能，可扫码下载。首次打开会弹出本次更新页，\n   页内附有同步器二维码，扫码即可下载手机端 KOLINK；\n   关于页的「手机端同步器」也随时能再打开。"
+        }
+      ]
     },
     "xmrw5xring": {
       "version": "1.4.10",
       "file_name": "downloads/腕上歌词本同步版_红米_v1.4.10.rpk",
-      "versionCode": 37
+      "versionCode": 37,
+      "updatelogs": [
+        {
+          "version": "1.4.10",
+          "content": "1. 添加了QQ音乐歌词源。加上原有的网易云、酷狗，表上直搜现为三源，\n   像周杰伦这类别处搜不到原唱的歌，也能在这里找到词。\n\n2. 丰富了同步器的功能，可扫码下载。首次打开会弹出本次更新页，\n   页内附有同步器二维码，扫码即可下载手机端 KOLINK；\n   关于页的「手机端同步器」也随时能再打开。"
+        }
+      ]
     },
     "xmrw6": {
       "version": "1.4.10",
       "file_name": "downloads/腕上歌词本同步版_红米_v1.4.10.rpk",
-      "versionCode": 37
+      "versionCode": 37,
+      "updatelogs": [
+        {
+          "version": "1.4.10",
+          "content": "1. 添加了QQ音乐歌词源。加上原有的网易云、酷狗，表上直搜现为三源，\n   像周杰伦这类别处搜不到原唱的歌，也能在这里找到词。\n\n2. 丰富了同步器的功能，可扫码下载。首次打开会弹出本次更新页，\n   页内附有同步器二维码，扫码即可下载手机端 KOLINK；\n   关于页的「手机端同步器」也随时能再打开。"
+        }
+      ]
     },
     "xmb10": {
       "version": "1.0.10",
       "file_name": "downloads/腕上歌词本同步版_标准版_v1.0.10.rpk",
-      "versionCode": 13
+      "versionCode": 13,
+      "updatelogs": [
+        {
+          "version": "1.0.10",
+          "content": "丰富了同步器的功能，可扫码下载。首次打开会弹出本次更新页，\n页内附有同步器二维码，扫码即可下载手机端 KOLINK；\n返回首页点「下载同步器」或到关于页「手机端同步器」，也随时能再打开。"
+        }
+      ]
     },
     "xmb10nfc": {
       "version": "1.0.10",
       "file_name": "downloads/腕上歌词本同步版_标准版_v1.0.10.rpk",
-      "versionCode": 13
+      "versionCode": 13,
+      "updatelogs": [
+        {
+          "version": "1.0.10",
+          "content": "丰富了同步器的功能，可扫码下载。首次打开会弹出本次更新页，\n页内附有同步器二维码，扫码即可下载手机端 KOLINK；\n返回首页点「下载同步器」或到关于页「手机端同步器」，也随时能再打开。"
+        }
+      ]
     },
     "xmb10p": {
       "version": "1.5.7",
       "file_name": "downloads/腕上歌词本同步版_10Pro方屏_v1.5.7.rpk",
-      "versionCode": 35
+      "versionCode": 35,
+      "updatelogs": [
+        {
+          "version": "1.5.7",
+          "content": "丰富了同步器的功能，可扫码下载。首次打开会弹出本次更新页，\n页内附有同步器二维码，扫码即可下载手机端 KOLINK；\n返回首页点「下载同步器」或到关于页「手机端同步器」，也随时能再打开。"
+        }
+      ]
     },
     "xmb11": {
       "version": "1.0.10",
       "file_name": "downloads/腕上歌词本同步版_标准版_v1.0.10.rpk",
-      "versionCode": 13
+      "versionCode": 13,
+      "updatelogs": [
+        {
+          "version": "1.0.10",
+          "content": "丰富了同步器的功能，可扫码下载。首次打开会弹出本次更新页，\n页内附有同步器二维码，扫码即可下载手机端 KOLINK；\n返回首页点「下载同步器」或到关于页「手机端同步器」，也随时能再打开。"
+        }
+      ]
     },
     "xmb11nfc": {
       "version": "1.0.10",
       "file_name": "downloads/腕上歌词本同步版_标准版_v1.0.10.rpk",
-      "versionCode": 13
+      "versionCode": 13,
+      "updatelogs": [
+        {
+          "version": "1.0.10",
+          "content": "丰富了同步器的功能，可扫码下载。首次打开会弹出本次更新页，\n页内附有同步器二维码，扫码即可下载手机端 KOLINK；\n返回首页点「下载同步器」或到关于页「手机端同步器」，也随时能再打开。"
+        }
+      ]
     },
     "xmb9": {
       "version": "1.0.10",
       "file_name": "downloads/腕上歌词本同步版_标准版_v1.0.10.rpk",
-      "versionCode": 13
+      "versionCode": 13,
+      "updatelogs": [
+        {
+          "version": "1.0.10",
+          "content": "丰富了同步器的功能，可扫码下载。首次打开会弹出本次更新页，\n页内附有同步器二维码，扫码即可下载手机端 KOLINK；\n返回首页点「下载同步器」或到关于页「手机端同步器」，也随时能再打开。"
+        }
+      ]
     }
   },
   "ext": {}
