@@ -3,7 +3,7 @@
     "id": "com.kozin.lyrics",
     "restype": "quick_app",
     "name": "腕上歌词本",
-    "description": "搜到的词存本地，没网也能唱。 表上双源直搜常见的歌，不用装插件；也能配手机端同步器搜词，全机型通用。\n\n · 搜歌：Xiaomi Watch S3 / S4、手环 9 Pro、Redmi Watch 5 / 6 可在表上双源直搜（网易云、酷狗），输入歌名或歌手，抬腕就找；不想直搜，也能用同步器推送。 \n · 同步器搜歌：所有机型都能用。手环 9 / 10 / 11 / 10 Pro 首次安装需扫码下载同步器 KOLINK，在手机端搜词后推送到表上                    有直搜的机型装了同步器一样能推送，两种方式随你。\n · 跟唱：三行视窗，当前句居中；注音、翻译逐句配。\n · 对拍：点当前句重新起拍，播放条显示进度。\n · 保存：点进去自动存，下次接着唱；全在本地，没网照样翻。",
+    "description": "搜到的词存本地，没网也能唱。 表上双源直搜常见的歌，不用装插件；也能配手机端同步器搜词，全机型通用。\n\n · 搜歌：Xiaomi Watch S3 / S4、手环 9 Pro、Redmi Watch 5 / 6 可在表上三源直搜（网易云、酷狗、QQ音乐），输入歌名或歌手，抬腕就找；不想直搜，也能用同步器推送。 \n · 同步器搜歌：所有机型都能用。手环 9 / 10 / 11 / 10 Pro 首次安装需扫码下载同步器 KOLINK，在手机端搜词后推送到表上                    有直搜的机型装了同步器一样能推送，两种方式随你。\n · 跟唱：三行视窗，当前句居中；注音、翻译逐句配。\n · 对拍：点当前句重新起拍，播放条显示进度。\n · 保存：点进去自动存，下次接着唱；全在本地，没网照样翻。",
     "preview": [
       "media/Vela_Virtual_Device-2026-12-06-14-29-09.png",
       "media/Vela_Virtual_Device-2026-12-06-14-31-44.png",
@@ -13,7 +13,7 @@
       "media/Vela_Virtual_Device-2026-12-06-21-35-11.png"
     ],
     "icon": "media/icon.png",
-    "cover": "media/腕上歌词本_头图_v21_2400x1600高分辨率.png",
+    "cover": "media/腕上歌词本_头图_v22_三源搜索.png",
     "author": [
       {
         "name": "kozin",
@@ -24,64 +24,64 @@
   "links": [],
   "downloads": {
     "xmrw5": {
-      "version": "1.4.4",
-      "file_name": "downloads/腕上歌词本同步版_红米_v1.4.4.rpk",
-      "versionCode": 31
+      "version": "1.4.10",
+      "file_name": "downloads/腕上歌词本同步版_红米_v1.4.10.rpk",
+      "versionCode": 37
     },
     "xmb9p": {
-      "version": "1.4.7",
-      "file_name": "downloads/腕上歌词本同步版_方屏_v1.4.7.rpk",
-      "versionCode": 28
+      "version": "1.5.3",
+      "file_name": "downloads/腕上歌词本同步版_方屏_v1.5.3.rpk",
+      "versionCode": 34
     },
     "xmws3": {
-      "version": "2.5.6",
-      "file_name": "downloads/腕上歌词本同步版_圆屏_v2.5.6.rpk",
-      "versionCode": 74
+      "version": "2.6.2",
+      "file_name": "downloads/腕上歌词本同步版_圆屏_v2.6.2.rpk",
+      "versionCode": 80
     },
     "xmws4": {
-      "version": "2.5.6",
-      "file_name": "downloads/腕上歌词本同步版_圆屏_v2.5.6.rpk",
-      "versionCode": 74
+      "version": "2.6.2",
+      "file_name": "downloads/腕上歌词本同步版_圆屏_v2.6.2.rpk",
+      "versionCode": 80
     },
     "xmrw5xring": {
-      "version": "1.4.4",
-      "file_name": "downloads/腕上歌词本同步版_红米_v1.4.4.rpk",
-      "versionCode": 31
+      "version": "1.4.10",
+      "file_name": "downloads/腕上歌词本同步版_红米_v1.4.10.rpk",
+      "versionCode": 37
     },
     "xmrw6": {
-      "version": "1.4.4",
-      "file_name": "downloads/腕上歌词本同步版_红米_v1.4.4.rpk",
-      "versionCode": 31
+      "version": "1.4.10",
+      "file_name": "downloads/腕上歌词本同步版_红米_v1.4.10.rpk",
+      "versionCode": 37
     },
     "xmb10": {
-      "version": "1.0.5",
-      "file_name": "downloads/腕上歌词本同步版_标准版_v1.0.5.rpk",
-      "versionCode": 8
+      "version": "1.0.10",
+      "file_name": "downloads/腕上歌词本同步版_标准版_v1.0.10.rpk",
+      "versionCode": 13
     },
     "xmb10nfc": {
-      "version": "1.0.5",
-      "file_name": "downloads/腕上歌词本同步版_标准版_v1.0.5.rpk",
-      "versionCode": 8
+      "version": "1.0.10",
+      "file_name": "downloads/腕上歌词本同步版_标准版_v1.0.10.rpk",
+      "versionCode": 13
     },
     "xmb10p": {
-      "version": "1.5.3",
-      "file_name": "downloads/腕上歌词本同步版_10Pro方屏_v1.5.3.rpk",
-      "versionCode": 31
+      "version": "1.5.7",
+      "file_name": "downloads/腕上歌词本同步版_10Pro方屏_v1.5.7.rpk",
+      "versionCode": 35
     },
     "xmb11": {
-      "version": "1.0.5",
-      "file_name": "downloads/腕上歌词本同步版_标准版_v1.0.5.rpk",
-      "versionCode": 8
+      "version": "1.0.10",
+      "file_name": "downloads/腕上歌词本同步版_标准版_v1.0.10.rpk",
+      "versionCode": 13
     },
     "xmb11nfc": {
-      "version": "1.0.5",
-      "file_name": "downloads/腕上歌词本同步版_标准版_v1.0.5.rpk",
-      "versionCode": 8
+      "version": "1.0.10",
+      "file_name": "downloads/腕上歌词本同步版_标准版_v1.0.10.rpk",
+      "versionCode": 13
     },
     "xmb9": {
-      "version": "1.0.5",
-      "file_name": "downloads/腕上歌词本同步版_标准版_v1.0.5.rpk",
-      "versionCode": 8
+      "version": "1.0.10",
+      "file_name": "downloads/腕上歌词本同步版_标准版_v1.0.10.rpk",
+      "versionCode": 13
     }
   },
   "ext": {}
